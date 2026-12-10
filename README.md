@@ -23,4 +23,4 @@ A FastAPI service that queues care plan requests for Celery workers and tracks t
 
 ### Contact
 
-- **Email** max2395125927@gmail.com
+- **Email:** max2395125927@gmail.com
