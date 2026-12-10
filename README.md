@@ -20,3 +20,7 @@ A FastAPI service that queues care plan requests for Celery workers and tracks t
 - **Frontend** · React, Next.js
 - **Backend** · Spring Boot, FastAPI, Node.js, Express
 - **Infrastructure** · PostgreSQL, Redis, Docker, AWS
+
+### Contact
+
+- **Email** max2395125927@gmail.com
